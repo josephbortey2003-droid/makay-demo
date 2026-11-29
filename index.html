@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>MAKAY Chopbar &amp; Catering | Ghanaian Food by the Pan · Atlanta, Ships to Every State</title>
+<meta name="description" content="MAKAY Chopbar & Catering, Atlanta GA. Ghanaian jollof, waakye, suya, soups and stews by the half pan, full pan and big bowl. Delivered in Georgia and shipped to every state. Pre-order on WhatsApp (706) 675-5456.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lexend:wght@300;400;500;600;700&display=swap">
+<style>
+/* MAKAY (Nov 29 2026). See brief.md. Their pans are the brand: aluminium-foil cards, chilli red + palm-oil orange on cream. */
+:root { --char: #1b1513; --char2: #2a211e; --red: #c8231f; --red-d: #9b1714; --palm: #e8862a; --cream: #f7efe3; --ink: #1b1513; --mute: #6e625b;
+  --head: "Archivo Black", Impact, sans-serif; --body: "Lexend", system-ui, sans-serif;
+  --foil: linear-gradient(135deg, #f3f3f1 0%, #c9cbcd 18%, #f7f7f5 32%, #b7babd 50%, #eeeeec 66%, #c3c5c8 82%, #f2f2f0 100%); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.65 var(--body); overflow-x: clip;
+  background-image: radial-gradient(rgba(200,35,31,.05) 1px, transparent 1.2px); background-size: 18px 18px; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.kick { font: 600 13px var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--red); }
+h2 { font: 400 clamp(34px, 4.8vw, 60px)/1 var(--head); letter-spacing: -.01em; margin: 10px 0 16px; text-transform: uppercase; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 8px; text-decoration: none; border: 0; cursor: pointer;
+  font: 700 16px var(--body); background: var(--red); color: #fff; box-shadow: 0 5px 0 var(--red-d); transition: transform .1s, box-shadow .1s; }
+.btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--red-d); }
+.btn.dark { background: var(--char); box-shadow: 0 5px 0 #000; } .btn.light { background: #fff; color: var(--ink); box-shadow: 0 5px 0 #cfc3b4; }
+
+/* top bar */
+.notice { background: var(--palm); color: var(--char); font: 600 14px var(--body); text-align: center; padding: 9px 16px; }
+.top { background: var(--char); color: #fff; position: sticky; top: 0; z-index: 10; }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 12px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo i { width: 44px; height: 44px; border-radius: 50%; background: #000; border: 3px solid var(--red); display: grid; place-items: center; font: 400 11px var(--head); color: #fff; font-style: normal; letter-spacing: .04em; }
+.logo b { font: 400 20px/1 var(--head); letter-spacing: .04em; } .logo small { display: block; font: 600 10.5px var(--body); letter-spacing: .2em; color: var(--palm); margin-top: 4px; }
+.top nav { display: flex; gap: 22px; align-items: center; font: 600 15px var(--body); } .top nav a { text-decoration: none; } .top nav .btn { padding: 10px 18px; font-size: 14.5px; box-shadow: 0 4px 0 var(--red-d); }
+
+/* hero */
+.hero { background: var(--char); color: #fff; position: relative; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; padding: 60px 0 70px; position: relative; z-index: 1; }
+.hero::after { content: ""; position: absolute; left: -10%; bottom: -40%; width: 60%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(232,134,42,.25), transparent 65%); }
+.hero h1 { font: 400 clamp(48px, 7vw, 100px)/.92 var(--head); text-transform: uppercase; margin: 14px 0 18px; letter-spacing: -.01em; }
+.hero h1 span { color: var(--palm); display: block; }
+.hero .lead { font-size: 19px; color: #e9ddd2; margin: 0 0 26px; max-width: 30em; }
+.hero .kick { color: var(--palm); }
+.btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.sizes { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+.sizes span { background: var(--foil); color: #333; font: 700 14px var(--body); padding: 8px 14px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15), 0 6px 14px -8px #000; }
+.stack { position: relative; height: 540px; }
+.stack figure { position: absolute; margin: 0; padding: 12px; background: var(--foil); border-radius: 10px; box-shadow: 0 30px 50px -24px #000, inset 0 0 0 2px rgba(255,255,255,.6); }
+.stack figure img { border-radius: 4px; object-fit: cover; width: 100%; height: 100%; }
+.stack .a { width: 64%; height: 70%; right: 0; top: 0; transform: rotate(3deg); }
+.stack .b { width: 52%; height: 52%; left: 0; bottom: 0; transform: rotate(-4deg); }
+.stack .c { width: 38%; height: 38%; right: 6%; bottom: 2%; transform: rotate(6deg); }
+
+/* ship band */
+.ship { background: var(--red); color: #fff; padding: 22px 0; }
+.ship .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font: 400 clamp(20px, 2.4vw, 28px) var(--head); text-transform: uppercase; }
+.ship small { font: 500 15px var(--body); text-transform: none; opacity: .9; display: block; }
+
+/* menu */
+.menu { padding: 84px 0; }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 24px 0 26px; }
+.tabs button { font: 700 15px var(--body); padding: 10px 16px; border-radius: 8px; border: 2px solid var(--char); background: #fff; cursor: pointer; color: var(--ink); }
+.tabs button[aria-selected="true"] { background: var(--char); color: #fff; }
+.panel { display: none; grid-template-columns: 1.15fr 1fr; gap: 26px; align-items: start; }
+.panel.on { display: grid; }
+.panel figure { margin: 0; padding: 14px; background: var(--foil); border-radius: 12px; box-shadow: 0 24px 40px -28px rgba(0,0,0,.7); }
+.panel figure img { width: 100%; aspect-ratio: 4/3.3; object-fit: cover; border-radius: 6px; }
+.dishes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.dishes li { background: #fff; border-radius: 10px; padding: 14px 16px; display: flex; justify-content: space-between; gap: 12px; align-items: center; border-left: 5px solid var(--red); box-shadow: 0 10px 20px -18px rgba(0,0,0,.6); }
+.dishes b { font: 600 17px var(--body); }
+.dishes span { font: 600 12.5px var(--body); color: var(--mute); white-space: nowrap; }
+.extra { margin-top: 14px; color: var(--mute); font-size: 15px; }
+
+/* catering */
+.cater { padding: 84px 0; background: var(--char); color: #fff; position: relative; overflow: hidden; }
+.cater::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 2px, transparent 2px 60px); }
+.cater .wrap { position: relative; display: grid; grid-template-columns: 1.2fr 1fr; gap: 50px; align-items: center; }
+.cater .kick { color: var(--palm); }
+.cater figure { margin: 0; border-radius: 14px; overflow: hidden; border: 10px solid #fff; transform: rotate(-1.5deg); box-shadow: 0 30px 60px -30px #000; }
+.cater blockquote { margin: 22px 0 26px; padding: 18px 20px; border-left: 5px solid var(--palm); background: rgba(255,255,255,.06); font-size: 17px; border-radius: 0 10px 10px 0; }
+.cater blockquote small { display: block; margin-top: 8px; color: #bfb2a7; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+
+/* pantry */
+.pantry { padding: 84px 0; }
+.pgrid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 50px; align-items: center; }
+.jar { position: relative; }
+.jar img { width: 100%; max-height: 560px; object-fit: cover; border-radius: 16px; }
+.jar span { position: absolute; left: 16px; top: 16px; background: var(--red); color: #fff; font: 400 15px var(--head); padding: 8px 14px; border-radius: 6px; text-transform: uppercase; }
+.prods { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 22px; }
+.prod { background: #fff; border-radius: 12px; padding: 20px; border-top: 6px solid var(--red); }
+.prod:nth-child(2) { border-top-color: var(--palm); }
+.prod b { font: 400 22px var(--head); text-transform: uppercase; display: block; } .prod p { margin: 6px 0 0; font-size: 15px; color: var(--mute); }
+
+/* story + reviews */
+.story { padding: 84px 0; background: #fff; border-block: 1px solid #eadfce; }
+.sgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+.story p.big { font: 400 clamp(24px, 2.8vw, 34px)/1.15 var(--head); text-transform: uppercase; margin: 10px 0 18px; }
+.q { background: var(--cream); border-radius: 12px; padding: 20px 22px; margin-bottom: 12px; font-size: 16px; }
+.q small { display: block; margin-top: 8px; font: 600 12px var(--body); letter-spacing: .14em; color: var(--red); text-transform: uppercase; }
+
+/* order */
+.order { padding: 84px 0; }
+.ogrid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 50px; align-items: start; }
+.contact { display: grid; gap: 10px; margin-top: 20px; }
+.contact a, .contact span { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 18px; border-radius: 10px; background: #fff; text-decoration: none; font: 600 16px var(--body); box-shadow: 0 10px 20px -18px rgba(0,0,0,.6); }
+.contact a em { font-style: normal; color: var(--mute); font-weight: 400; font-size: 14px; }
+form { padding: 26px; border-radius: 14px; background: var(--foil); box-shadow: 0 30px 50px -30px rgba(0,0,0,.7), inset 0 0 0 2px rgba(255,255,255,.7); display: grid; gap: 14px; }
+form .inner { background: #fff; border-radius: 8px; padding: 24px; display: grid; gap: 14px; }
+form h3 { font: 400 26px var(--head); text-transform: uppercase; margin: 0; }
+form label { display: grid; gap: 6px; font: 600 14px var(--body); color: var(--mute); }
+form input, form select, form textarea { font: 400 16px var(--body); padding: 12px 13px; border: 2px solid #e3d8ca; border-radius: 8px; background: var(--cream); color: var(--ink); width: 100%; }
+.seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg label { display: inline-flex; flex-direction: row; align-items: center; gap: 8px; border: 2px solid #e3d8ca; border-radius: 8px; padding: 9px 12px; color: var(--ink); cursor: pointer; font-weight: 600; }
+.seg input { width: auto; accent-color: var(--red); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.note { font-size: 13.5px; color: var(--mute); margin: 0; }
+.foot { background: var(--char); color: #cdbfb2; padding: 28px 0; font-size: 14px; }
+.foot .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+
+@media (max-width: 920px) {
+  .top nav a:not(.btn) { display: none; }
+  .hero .wrap, .panel.on, .cater .wrap, .pgrid, .sgrid, .ogrid { grid-template-columns: 1fr; }
+  .stack { height: 420px; order: -1; } .cater figure { transform: none; }
+}
+@media (max-width: 520px) {
+  .hero .wrap { text-align: center; } .hero .lead { margin-inline: auto; } .btns, .sizes { justify-content: center; } .btns .btn { width: 100%; justify-content: center; }
+  .stack { height: 340px; } .prods, .two { grid-template-columns: 1fr; } .logo small { display: none; }
+  .ship .wrap { justify-content: center; text-align: center; }
+}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="notice">Pre-order only · please give us notice before your date · delivered in Georgia, shipped to every state</div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><i>MAKAY</i><span><b>MAKAY</b><small>CHOPBAR &amp; CATERING</small></span></a>
+  <nav><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#pantry">Hot sauce</a><a class="btn" href="#order">Pre-order</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="kick">Atlanta, Georgia · Rooted in Ghana</div>
+    <h1>Ghana food <span>by the pan.</span></h1>
+    <p class="lead">Jollof, waakye, suya, light soup, palm nut soup and more, cooked to order in half pans, full pans and big bowls. Delivered across Georgia and shipped to every state.</p>
+    <div class="btns"><a class="btn" href="#order">Pre-order a pan</a><a class="btn light" href="#menu">See the menu</a></div>
+    <div class="sizes"><span>¼ pan</span><span>½ pan</span><span>Full pan</span><span>Big bowl</span></div>
+  </div>
+  <div class="stack" aria-hidden="true">
+    <figure class="a"><img src="img/pans_mix.jpg" alt=""></figure>
+    <figure class="b"><img src="img/tilapia_pan.jpg" alt=""></figure>
+    <figure class="c"><img src="img/kelewele.jpg" alt=""></figure>
+  </div>
+</div></section>
+<div class="ship"><div class="wrap"><span>We ship to every state<small>Order from anywhere in the U.S.</small></span><span>4.8★ on Google<small>Catering for weddings, parties and events</small></span></div></div>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="kick">The menu</div>
+  <h2>Pick your pan</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-p="p1">Jollof &amp; rice</button><button role="tab" aria-selected="false" data-p="p2">Waakye</button>
+    <button role="tab" aria-selected="false" data-p="p3">Suya &amp; grills</button><button role="tab" aria-selected="false" data-p="p4">Soups</button>
+    <button role="tab" aria-selected="false" data-p="p5">Stews</button><button role="tab" aria-selected="false" data-p="p6">Fish</button>
+    <button role="tab" aria-selected="false" data-p="p7">Sides &amp; small chops</button>
+  </div>
+  <div class="panel on" id="p1"><figure><img src="img/jollof_pan.jpg" alt="Pan of jollof rice with goat" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Jollof with goat stew</b><span>½ · full pan</span></li><li><b>Jollof with beef stew</b><span>½ · full pan</span></li><li><b>Jollof with fish stew</b><span>½ · full pan</span></li><li><b>Jollof with chicken stew</b><span>½ · full pan</span></li><li><b>Veggie jollof</b><span>½ · full pan</span></li><li><b>Fried rice</b> &nbsp;shrimp, beef, chicken or veg<span>½ · full pan</span></li><li><b>Salad</b> &nbsp;with chicken, corned beef or sardine<span>½ · full pan</span></li></ul></div>
+  <div class="panel" id="p2"><figure><img src="img/banku_platter.jpg" alt="Ghanaian platter" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Waakye with fish stew</b><span>½ · full pan</span></li><li><b>Waakye with chicken stew</b><span>½ · full pan</span></li><li><b>Waakye with goat stew</b><span>½ · full pan</span></li><li><b>Waakye with assorted stew</b> &nbsp;fish, beef, eggs, wele, shito<span>½ · full pan</span></li></ul>
+    <p class="extra" style="grid-column:1/-1">All waakye comes with gari and spaghetti.</p></div>
+  <div class="panel" id="p3"><figure><img src="img/suya_pan.jpg" alt="Pan of suya with onions and peppers" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Suya</b> &nbsp;gizzard, chicken, lamb, beef or hen<span>¼ · ½ pan</span></li><li><b>Beef suya steak</b><span>½ · full pan</span></li><li><b>Grilled / fried chicken</b><span>½ · full pan</span></li><li><b>Fried beef</b><span>½ · full pan</span></li><li><b>Fried goat</b><span>½ · full pan</span></li></ul></div>
+  <div class="panel" id="p4"><figure><img src="img/light_soup.jpg" alt="Light soup with fufu" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Peanut butter soup</b> &nbsp;chicken, goat, beef, fish or cow feet</li><li><b>Hot pepper (light) soup</b> &nbsp;fresh fish, chicken, goat or beef</li><li><b>Palm nut soup</b> &nbsp;chicken, assorted fish, cow feet or goat</li><li><b>Kenkey, banku &amp; rice balls</b><span>to go with it</span></li></ul></div>
+  <div class="panel" id="p5"><figure><img src="img/palava.jpg" alt="Spinach stew" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Okra stew</b> &nbsp;fish, goat, chicken or assorted</li><li><b>Tomato stew</b> &nbsp;chicken, goat, fish, beef, gizzard or cow feet</li><li><b>Vegetable stew</b> &nbsp;goat, beef, chicken, gizzard or cow feet</li><li><b>Spinach palava sauce</b> &nbsp;smoked mackerel</li><li><b>Spinach abomu stew</b> &nbsp;smoked mackerel</li><li><b>Tuo zaafi</b> &nbsp;assorted stew with 3 balls</li></ul></div>
+  <div class="panel" id="p6"><figure><img src="img/grilled_fish.jpg" alt="Whole grilled fish" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Grilled tilapia</b><span>whole · ½ · full pan</span></li><li><b>Fried tilapia</b><span>½ · full pan</span></li><li><b>Fried croaker</b><span>½ · full pan</span></li><li><b>Fried red snapper</b><span>½ · full pan</span></li><li><b>Fried golden pomfret</b><span>½ · full pan</span></li><li><b>Seared salmon</b><span>½ · full pan</span></li></ul></div>
+  <div class="panel" id="p7"><figure><img src="img/puffpuff.jpg" alt="Puff puff frying" loading="lazy"></figure>
+    <ul class="dishes"><li><b>Kelewele</b><span>½ · full pan</span></li><li><b>Fried plantain</b><span>½ · full pan</span></li><li><b>Puff puff</b><span>½ · full pan</span></li><li><b>Beef patty (meat pie)</b><span>each</span></li><li><b>Spring rolls</b><span>for events</span></li></ul></div>
+  <p class="extra">Ask us for today's prices when you order. Big bowls available on request.</p>
+</div></section>
+
+<section class="cater" id="catering"><div class="wrap">
+  <figure><img src="img/buffet.jpg" alt="MAKAY catering buffet set up with chafing dishes" loading="lazy"></figure>
+  <div>
+    <div class="kick">Catering &amp; events</div>
+    <h2>Weddings, parties, church &amp; office</h2>
+    <p style="margin:0;color:#e9ddd2">Full buffet setups or trays dropped at your door. Tell us the date and how many guests, and we'll build the menu with you.</p>
+    <blockquote>"Makay Chopbar catered my wedding last weekend and everything was a hit!"<small>Google review</small></blockquote>
+    <a class="btn" href="#order">Plan my event</a>
+  </div>
+</div></section>
+
+<section class="pantry" id="pantry"><div class="wrap pgrid">
+  <div class="jar"><img src="img/hotsauce.jpg" alt="Jars of MAKAY MK hot sauce" loading="lazy"><span>MAKAY pantry</span></div>
+  <div>
+    <div class="kick">Take the heat home</div>
+    <h2>Hot sauce &amp; shito</h2>
+    <p style="margin:0;color:var(--mute)">Not your regular hot sauce: made with organic ingredients from the motherland and here in the U.S.</p>
+    <div class="prods">
+      <div class="prod"><b>MAKAY African Hot Sauce</b><p>Dip, spread, top and sauce. Every sale helps support local farmers and traders.</p></div>
+      <div class="prod"><b>Homemade Shito</b><p>Regular or premium, hot or mild.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="story"><div class="wrap sgrid">
+  <div>
+    <div class="kick">Our story</div>
+    <p class="big">Started when no one could travel home.</p>
+    <p style="margin:0;color:var(--mute)">When people couldn't travel to the motherland, MAKAY brought the food to them: hot, real Ghanaian dishes cooked in Atlanta and sent wherever they were. That's how MAKAY Catering was born.</p>
+  </div>
+  <div>
+    <div class="q">"I want to thank Paul and the Makay Chop Bar &amp; Catering team for an excellent experience last week.  We ordered light goat soup, and the food was delivered earlier than expected and very well packaged."<small>Google review</small></div>
+    <div class="q">"MAKAY Chopbar never disappoints! The food is delicious, fresh, and full of authentic flavors. Portions are great, and the quality is always consistent."<small>Google review</small></div>
+  </div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap ogrid">
+  <div>
+    <div class="kick">Pre-order</div>
+    <h2>Build your order</h2>
+    <p style="margin:0;color:var(--mute)">Pick your dishes and pan size, tell us the date, and WhatsApp opens with your order ready to send. We'll confirm the price and timing.</p>
+    <div class="contact">
+      <a href="https://wa.me/17066755456" target="_blank" rel="noopener">WhatsApp / call <em>(706) 675-5456</em></a>
+      <a href="tel:+14703187890">Call <em>(470) 318-7890</em></a>
+      <a href="mailto:makaychopbar@gmail.com">Email <em>makaychopbar@gmail.com</em></a>
+      <a href="https://www.instagram.com/makaychopbar/" target="_blank" rel="noopener">Instagram <em>@makaychopbar</em></a>
+      <span>Atlanta pickup <em style="font-style:normal;color:var(--mute);font-weight:400;font-size:14px">1082 Fountain Dr SW, Atlanta, GA 30314</em></span>
+    </div>
+  </div>
+  <form id="f"><div class="inner">
+    <h3>Your order</h3>
+    <label>Dish(es)<input id="d" placeholder="e.g. Jollof with goat stew, kelewele"></label>
+    <label>Pan size</label>
+    <div class="seg"><label><input type="radio" name="s" value="¼ pan">¼ pan</label><label><input type="radio" name="s" value="½ pan" checked>½ pan</label><label><input type="radio" name="s" value="Full pan">Full pan</label><label><input type="radio" name="s" value="Big bowl">Big bowl</label></div>
+    <div class="two"><label>Date needed<input type="date" id="dt"></label><label>Guests (if catering)<input id="g" inputmode="numeric" placeholder="e.g. 60"></label></div>
+    <div class="two"><label>How do you want it?<select id="h"><option>Pick up in Atlanta</option><option>Delivery in Georgia</option><option>Ship to another state</option></select></label><label>City / state<input id="c" placeholder="e.g. Houston, TX"></label></div>
+    <label>Your name<input id="n" placeholder="Your name"></label>
+    <button class="btn" type="submit">Send order on WhatsApp</button>
+    <p class="note">We'll reply to confirm the price, date and delivery or shipping.</p>
+  </div></form>
+</div></section>
+<footer class="foot"><div class="wrap"><span>© MAKAY Catering LLC · MAKAY Chopbar</span><span>Atlanta, GA · Rooted in Ghana · Shipping to every state</span></div></footer>
+
+<script>
+document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === b.dataset.p));
+}));
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const size = (document.querySelector('input[name=s]:checked') || {}).value || '';
+  const dt = v('dt') ? new Date(v('dt') + 'T00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) : 'flexible';
+  const t = `Hi MAKAY! I'd like to pre-order.\nDish(es): ${v('d') || '—'}\nSize: ${size}\nDate: ${dt}\nGuests: ${v('g') || '—'}\n${v('h')}${v('c') ? ' — ' + v('c') : ''}\nName: ${v('n') || '—'}`;
+  window.open('https://wa.me/17066755456?text=' + encodeURIComponent(t), '_blank');
+});
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/makay-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
